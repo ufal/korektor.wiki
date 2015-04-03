@@ -37,5 +37,6 @@ FN          | Number of words with spelling errors that the spell checker did no
 
 ### Results
 
+[[images/figure_1.png]]
 
 
