@@ -37,6 +37,8 @@ FN          | Number of words with spelling errors that the spell checker did no
 
 ### Results
 
+#### Error detection based on varying edit distances
+
 Dataset	|	Max edit distance	|	Precision	|	Recall	|	F1-score
 ----------	|	----------	|	----------	|	----------	|	----------
 kor-cz-130202	|	1-edit	|	94.7	|	90.8	|	92.7
