@@ -1,4 +1,6 @@
 ### Datasets
+_____________________________________________________
+
 
 Dataset name          | Source 
 ------------          | -------
@@ -7,6 +9,7 @@ syn2005               | Czech National Corpus (CNC) - http://hdl.handle.net/1185
 syn2010               | Czech National Corpus (CNC) - http://hdl.handle.net/11858/00-097C-0000-0023-119F-6
 
 ### Evaluation
+_____________________________________________________
 
 precision = TP / (TP + FP)
 
@@ -36,6 +39,7 @@ FN          | Number of words with spelling errors that the spell checker did no
 
 
 ### Results
+_____________________________________________________
 
 #### Error detection based on varying edit distances
 
