@@ -37,6 +37,24 @@ FN          | Number of words with spelling errors that the spell checker did no
 
 ### Results
 
-[[images/figure_1.png]]
+Dataset	|	Precision	|	Recall	|	F1-score
+----------	|	----------	|	----------	|	----------
+kor-cz-130202-1-ed	|	94.7	|	90.8	|	92.7
+syn2005-1-ed	|	95.7	|	90.8	|	93.2
+syn2010-1-ed	|	94.7	|	89.9	|	92.2
+kor-cz-130202-2-ed	|	94.1	|	95.4	|	94.8
+syn2005-2-ed	|	95.0	|	95.9	|	95.4
+syn2010-2-ed	|	94.1	|	95.0	|	94.5
+kor-cz-130202-3-ed	|	94.1	|	95.4	|	94.8
+syn2005-3-ed	|	95.0	|	95.9	|	95.4
+syn2010-3-ed	|	94.1	|	95.0	|	94.5
+kor-cz-130202-4-ed	|	94.1	|	95.4	|	94.8
+syn2005-4-ed	|	95.0	|	95.9	|	95.4
+syn2010-4-ed	|	94.1	|	95.0	|	94.5
+kor-cz-130202-5-ed	|	94.1	|	95.4	|	94.8
+syn2005-5-ed	|	95.0	|	95.9	|	95.4
+syn2010-5-ed	|	94.1	|	95.0	|	94.5
+
+
 
 
