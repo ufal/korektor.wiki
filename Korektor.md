@@ -1,5 +1,3 @@
-[TOC]
-
 ### Datasets 
 ***
 
@@ -65,3 +63,4 @@ syn2010	|	“	|	94.1	|	95.0	|	94.5
 
 > Note that the the results are same for edit distances 2,3,4,5. This maybe due to the edit distance does not > really influence the error detection much.
 
+[TOC]
