@@ -63,9 +63,7 @@ syn2010	|	“	|	94.1	|	95.0	|	94.5
 
 > Note that the results are same for edit distances 2,3,4,5. This maybe due to the edit distance parameter does not really influence the error detection much.
 
-
-#                   |  top-1   |  top-1   |  top-1   |  top-2   |  top-2   |  top-2   |  top-3   |  top-3   |  top-3   
-dataset             |precision |  recall  | F1-score |precision |  recall  | F1-score |precision |  recall  | F1-score 
+dataset             |P |  R  | F1 |P |  R  | F1 |P |  R  | F1 
 ------------------  |----------|----------|----------|----------|----------|----------|----------|----------|----------
 kor-cz-130202-1-ed  |   85.2   |   89.9   |   87.5   |   90.9   |   90.5   |   90.7   |   93.3   |   90.7   |   92.0   
 syn2005-1-ed        |   87.9   |   90.1   |   89.0   |   92.3   |   90.5   |   91.4   |   93.7   |   90.7   |   92.2   
@@ -111,4 +109,4 @@ syn2005-4-ed        |   86.8   |   95.5   |   91.0   |   91.4   |   95.7   |   9
 syn2010-4-ed        |   85.0   |   94.4   |   89.5   |   90.9   |   94.8   |   92.8   |   91.8   |   94.8   |   93.3   
 kor-cz-130202-5-ed  |   84.2   |   94.9   |   89.2   |   91.0   |   95.3   |   93.1   |   93.2   |   95.4   |   94.3   
 syn2005-5-ed        |   86.8   |   95.5   |   91.0   |   91.4   |   95.7   |   93.5   |   92.7   |   95.8   |   94.2   
-syn2010-5-ed        |   85.0   |   94.4   |   89.5   |   90.9   |   94.8   |   92.8   |   91.8   |   94.8   |   93.3   
+syn2010-5-ed        |   85.0   |   94.4   |   89.5   |   90.9   |   94.8   |   92.8   |   91.8   |   94.8   |   93.3    
