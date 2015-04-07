@@ -63,6 +63,11 @@ syn2010	|	“	|	94.1	|	95.0	|	94.5
 
 > Note that the results are same for edit distances 2,3,4,5. This maybe due to the edit distance parameter does not really influence the error detection much.
 
+
+
+#### Error correction results for varying edit distances
+
+
 dataset             |P |  R  | F1 |P |  R  | F1 |P |  R  | F1 
 ------------------  |----------|----------|----------|----------|----------|----------|----------|----------|----------
 kor-cz-130202-1-ed  |   85.2   |   89.9   |   87.5   |   90.9   |   90.5   |   90.7   |   93.3   |   90.7   |   92.0   
