@@ -87,4 +87,12 @@ syn2005-5-ed | 86.8 | 95.5 | 91.0 | 91.4 | 95.7 | 93.5 | 92.7 | 95.8 | 94.2
 syn2010-5-ed | 85.0 | 94.4 | 89.5 | 90.9 | 94.8 | 92.8 | 91.8 | 94.8 | 93.3
 
 
-[[./images/figure_5.png]]
+[[/images/err_corr_ed_1.png]]
+
+[[/images/err_corr_ed_2.png]]
+
+[[/images/err_corr_ed_3.png]]
+
+[[/images/err_corr_ed_4.png]]
+
+[[/images/err_corr_ed_5.png]]
