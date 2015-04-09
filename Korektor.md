@@ -42,6 +42,8 @@ _____________________________________________________
 
 #### Error detection based on varying edit distances
 
+[[/images/err_det_all_ed.png]]
+
 Dataset	|	Max edit distance	|	Precision	|	Recall	|	F1-score
 ----------	|	----------	|	----------	|	----------	|	----------
 kor-cz-130202	|	1-edit	|	94.7	|	90.8	|	92.7
