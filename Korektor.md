@@ -102,8 +102,9 @@ syn2010-5-ed | 85.0 | 94.4 | 89.5 | 90.9 | 94.8 | 92.8 | 91.8 | 94.8 | 93.3
 
 #### Binarized language model comparison : KenLM Vs Korektor
 
-Ken LM parameters| ARPA LM   | Binarized KenLM | Binarized Korektor LM |
------------------|-----------|-----------------| ----------------------|
-No pruning       | 3.2G      |                 | 415MB                 |
-trigram pruning  | 1.2G      | 884M (probing)  | 194M                  |
-                 |           | 425  (trie)     |                       |
+Ken LM parameters                                  | ARPA LM   | Binarized KenLM             | Binarized Korektor LM |
+-----------------------------------                |-----------|-----------------            | ----------------------|
+No pruning                                         | 3.2G      |                             | 415MB                 |
+trigram pruning (singleton)                        | 1.2G      | 884M (probing), 425M (trie) | 194M       |
+trigram+bigram pruning (singleton)                 | 540M      | 401M (probing), 202M (trie) | 82M        |
+trigram+bigram pruning (singleton+ count 2 ngrams) | 290M      | 240M (probing), 135M (trie) | 46M        |
