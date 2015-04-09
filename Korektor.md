@@ -109,10 +109,20 @@ trigram pruning (singleton)                        | 1.2G      | 884M (probing),
 trigram+bigram pruning (singleton)                 | 540M      | 401M (probing), 202M (trie) | 82M        |
 trigram+bigram pruning (singleton+ count 2 ngrams) | 290M      | 240M (probing), 135M (trie) | 46M        |
 
-##### Performance of different pruned korektor LM models on dataset _SYN2005_
+##### Error detection performance of dataset _SYN2005_ with respect to different pruned korektor LM models
 Dataset  (syn2005)                | Precision  |  Recall  |  F1-score  |
 ----------------------------------| -----------| ---------| ------------ |
 no_pruning               |    95.0    |   95.9   |    95.4    |
 prune_001 (trigram singleton)                |    95.0    |   95.9   |    95.4    |
 prune_01  (bigram+trigram singletons)               |    95.0    |   95.9   |    95.4    |
 prune_02  (bigram+trigram singleton and count 2 ngrams)              |    95.0    |   95.9   |    95.4  |
+
+##### Error correction performance of dataset _SYN2005_ with respect to different pruned korektor LM models
+
+Item                   |  top-1   |  top-1   |  top-1   |  top-2   |  top-2   |  top-2   |  top-3   |  top-3   |  top-3   |
+----                   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |
+Dataset  (syn2005)              |precision |  recall  | F1-score |precision |  recall  | F1-score |precision |  recall  | F1-score |
+no_pruning          |   86.8   |   95.5   |   91.0   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
+prune_001 (trigram singleton)           |   87.3   |   95.5   |   91.2   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
+prune_01  (bigram+trigram singletons)            |   87.7   |   95.5   |   91.5   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
+prune_02  (bigram+trigram singleton and count 2 ngrams)            |   86.4   |   95.5   |   90.7   |   91.4   |   95.7   |   93.5   |   92.7   |   95.8   |   94.2   |
