@@ -139,14 +139,34 @@ povesti|no_pruning       |    98.8    |   94.5   |    96.6    |
 
 ##### Spell checker error correction performance: unpruned Vs pruned LM models 
 
-Item                   |  top-1   |  top-1   |  top-1   |  top-2   |  top-2   |  top-2   |  top-3   |  top-3   |  top-3   |
-----                   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |
-Dataset  (syn2005)              |precision |  recall  | F1-score |precision |  recall  | F1-score |precision |  recall  | F1-score |
-no_pruning          |   86.8   |   95.5   |   91.0   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
-prune_001 (trigram singleton)           |   87.3   |   95.5   |   91.2   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
-prune_01  (bigram+trigram singletons)            |   87.7   |   95.5   |   91.5   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
-prune_02  (bigram+trigram singleton and count 2 ngrams)            |   86.4   |   95.5   |   90.7   |   91.4   |   95.7   |   93.5   |   92.7   |   95.8   |   94.2   |
+-\-   | -\-                   |  top-1   |  top-1   |  top-1   |  top-2   |  top-2   |  top-2   |  top-3   |  top-3   |  top-3   |
+----  | -----------------    |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |
+Test dataset | LM pruning parameters              |precision |  recall  | F1-score |precision |  recall  | F1-score |precision |  recall  | F1-score |
+Olga | no_pruning          |   86.8   |   95.5   |   91.0   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
+" |prune_001 (trigram singleton)           |   87.3   |   95.5   |   91.2   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
+" |prune_01  (bigram+trigram singletons)            |   87.7   |   95.5   |   91.5   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
+" |prune_02  (bigram+trigram singleton and count 2 ngrams)            |   86.4   |   95.5   |   90.7   |   91.4   |   95.7   |   93.5   |   92.7   |   95.8   |   94.2   |
 
+
+##### Diacritics error detection performance: unpruned Vs pruned LM models 
+
+Test dataset|LM pruning parameters| Precision  |Recall  |  F1-score  |
+------------------|-----------------------------------|---------------|---------|----------------|
+dejiny|no_pruning        |    99.5    |   97.9   |    98.7    |
+" |prune_001 (trigram singleton)         |    99.5    |   97.9   |    98.7    |
+" |prune_01 (bigram+trigram singletons)          |    99.5    |   97.9   |    98.7    |
+" |prune_02 (bigram+trigram singleton and count 2 ngrams)          |    99.5    |   97.8   |    98.6    |
+lisky|no_pruning         |    99.5    |   98.1   |    98.8    |
+" |prune_001 (trigram singleton)          |    99.5    |   98.1   |    98.8    |
+" |prune_01 (bigram+trigram singletons)           |    99.4    |   98.1   |    98.8    |
+" |prune_02 (bigram+trigram singleton and count 2 ngrams)           |    99.4    |   98.1   |    98.8    |
+povesti|no_pruning       |    98.8    |   94.5   |    96.6    |
+" |prune_001 (trigram singleton)        |    98.7    |   94.5   |    96.6    |
+" |prune_01 (bigram+trigram singletons)         |    98.7    |   94.4   |    96.5    |
+" |prune_02 (bigram+trigram singleton and count 2 ngrams)         |    98.7    |   94.4   |    96.5    |
+
+
+##### Diacritics error correction performance: unpruned Vs pruned LM models 
 
 -/- |-/-|top-1   |  top-1   |  top-1   |  top-2   |  top-2   |  top-2   |  top-3   |  top-3   |  top-3   |
 ------| ------| --------|      ---------|  -------------| ---------------| -----------| ---------------| -------------| ---------------| ------------- |
