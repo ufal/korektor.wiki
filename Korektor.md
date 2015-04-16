@@ -111,12 +111,12 @@ trigram+bigram pruning (singleton+ count 2 ngrams) | 290M      | 240M (probing),
 
 ##### Spell checker error detection performance: unpruned Vs pruned LM models 
 
-Test dataset (olga)               | Precision  |  Recall  |  F1-score  |
-----------------------------------| -----------| ---------| ------------ |
-no_pruning               |    95.0    |   95.9   |    95.4    |
-prune_001 (trigram singleton)                |    95.0    |   95.9   |    95.4    |
-prune_01  (bigram+trigram singletons)               |    95.0    |   95.9   |    95.4    |
-prune_02  (bigram+trigram singleton and count 2 ngrams)              |    95.0    |   95.9   |    95.4  |
+Test dataset| LM pruning parameters               | Precision  |  Recall  |  F1-score  |
+------------------|----------------------------------| -----------| ---------| ------------ |
+Olga | no_pruning               |    95.0    |   95.9   |    95.4    |
+" | prune_001 (trigram singleton)                |    95.0    |   95.9   |    95.4    |
+" | prune_01  (bigram+trigram singletons)               |    95.0    |   95.9   |    95.4    |
+" | prune_02  (bigram+trigram singleton and count 2 ngrams)              |    95.0    |   95.9   |    95.4  |
 
 ##### Diacritics error detection performance: unpruned Vs pruned LM models 
 
