@@ -109,14 +109,16 @@ trigram pruning (singleton)                        | 1.2G      | 884M (probing),
 trigram+bigram pruning (singleton)                 | 540M      | 401M (probing), 202M (trie) | 82M        |
 trigram+bigram pruning (singleton+ count 2 ngrams) | 290M      | 240M (probing), 135M (trie) | 46M        |
 
-##### Error detection performance of dataset _SYN2005_ with respect to different pruned korektor LM models
-Dataset  (syn2005)                | Precision  |  Recall  |  F1-score  |
+##### Spell checker error detection performance: unpruned Vs pruned LM models 
+
+Test dataset (olga)               | Precision  |  Recall  |  F1-score  |
 ----------------------------------| -----------| ---------| ------------ |
 no_pruning               |    95.0    |   95.9   |    95.4    |
 prune_001 (trigram singleton)                |    95.0    |   95.9   |    95.4    |
 prune_01  (bigram+trigram singletons)               |    95.0    |   95.9   |    95.4    |
 prune_02  (bigram+trigram singleton and count 2 ngrams)              |    95.0    |   95.9   |    95.4  |
 
+##### Diacritics error detection performance: unpruned Vs pruned LM models 
 
 Test dataset|LM pruning parameters| Precision  |Recall  |  F1-score  |
 ------------------|-----------------------------------|---------------|---------|----------------|
@@ -135,7 +137,7 @@ povesti|no_pruning       |    98.8    |   94.5   |    96.6    |
 
 
 
-##### Error correction performance of dataset _SYN2005_ with respect to different pruned korektor LM models
+##### Spell checker error correction performance: unpruned Vs pruned LM models 
 
 Item                   |  top-1   |  top-1   |  top-1   |  top-2   |  top-2   |  top-2   |  top-3   |  top-3   |  top-3   |
 ----                   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |
