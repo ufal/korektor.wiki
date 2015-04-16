@@ -121,17 +121,17 @@ prune_02  (bigram+trigram singleton and count 2 ngrams)              |    95.0  
 Test dataset|LM pruning parameters| Precision  |Recall  |  F1-score  |
 ------------------|-----------------------------------|---------------|---------|----------------|
 dejiny|no_pruning        |    99.5    |   97.9   |    98.7    |
-dejiny|prune_001         |    99.5    |   97.9   |    98.7    |
-dejiny|prune_01          |    99.5    |   97.9   |    98.7    |
-dejiny|prune_02          |    99.5    |   97.8   |    98.6    |
+|prune_001 (trigram singleton)         |    99.5    |   97.9   |    98.7    |
+|prune_01 (bigram+trigram singletons)          |    99.5    |   97.9   |    98.7    |
+|prune_02 (bigram+trigram singleton and count 2 ngrams)          |    99.5    |   97.8   |    98.6    |
 lisky|no_pruning         |    99.5    |   98.1   |    98.8    |
-lisky|prune_001          |    99.5    |   98.1   |    98.8    |
-lisky|prune_01           |    99.4    |   98.1   |    98.8    |
-lisky|prune_02           |    99.4    |   98.1   |    98.8    |
+|prune_001 (trigram singleton)          |    99.5    |   98.1   |    98.8    |
+|prune_01 (bigram+trigram singletons)           |    99.4    |   98.1   |    98.8    |
+|prune_02 (bigram+trigram singleton and count 2 ngrams)           |    99.4    |   98.1   |    98.8    |
 povesti|no_pruning       |    98.8    |   94.5   |    96.6    |
-povesti|prune_001        |    98.7    |   94.5   |    96.6    |
-povesti|prune_01         |    98.7    |   94.4   |    96.5    |
-povesti|prune_02         |    98.7    |   94.4   |    96.5    |
+|prune_001 (trigram singleton)        |    98.7    |   94.5   |    96.6    |
+|prune_01 (bigram+trigram singletons)         |    98.7    |   94.4   |    96.5    |
+|prune_02 (bigram+trigram singleton and count 2 ngrams)         |    98.7    |   94.4   |    96.5    |
 
 
 ##### Error correction performance of dataset _SYN2005_ with respect to different pruned korektor LM models
