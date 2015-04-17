@@ -1,6 +1,10 @@
 ### Datasets 
 ***
 
+
+#### Datasets for LM training 
+
+
 Dataset name          | Source 
 ------------          | -------
 korektor-czech-130202 | The current Korektor model
@@ -10,6 +14,7 @@ syn2010               | Czech National Corpus (CNC) - http://hdl.handle.net/1185
 
 #### Test datasets for spell checking task
 
+
 Dataset name           | Corpus size (tokens)  | Error tokens  |
 --------------           | ------------------- | --------------- |
 Olga                       | 1371              | 218             |
@@ -17,6 +22,7 @@ Olga                       | 1371              | 218             |
 
 
 #### Test datasets for diacritics task
+
 
 Dataset name           | Corpus size (tokens)  | Error tokens  |
 --------------           | ------------------- | --------------- |
