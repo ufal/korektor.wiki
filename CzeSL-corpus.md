@@ -1,4 +1,4 @@
-    **Freq**  **Error token**           **Gold token**                  **Error tag in CzeSL corpus**
+**Freq**  **Error token**           **Gold token**                  **Error tag in CzeSL corpus**
     287 sem                      	jsem                     	formProtJ0+incorBase
     225 ja                       	já                       	formQuant0+incorBase
     202 sme                      	jsme                     	formProtJ0+incorBase
@@ -6147,5 +6147,4 @@
       2 nasi                     	naši                     	formCaron0+incorBase
       2 našii                    	našich                   	formSingCh+incorInfl
       2 naších                   	našich                   	formQuant1+incorInfl
-      2 nášich                   	našich                   	formQuant1+incorBase
-      2 Nashledanou              	shledanou                	w
+      2 nášich                   	našich
