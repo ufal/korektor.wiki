@@ -103,12 +103,12 @@ syn2010-5-ed | 85.0 | 94.4 | 89.5 | 90.9 | 94.8 | 92.8 | 91.8 | 94.8 | 93.3
 #### Binarized language model comparison : KenLM Vs Korektor
 
 
-Key  | Description
-
+Key  | Description |
+------| ----------- |
 No pruning | no pruning in the n-gram counts |
-prune_001  | trigram pruning (singleton) 
-prune_01   | trigram+bigram pruning (singleton)
-prune_02   | trigram+bigram pruning (singleton+ count 2 ngrams)
+prune_001  | trigram pruning (singleton) |
+prune_01   | trigram+bigram pruning (singleton) |
+prune_02   | trigram+bigram pruning (singleton+ count 2 ngrams) |
 
 
 Ken LM parameters                                  | ARPA LM   | Binarized KenLM             | Binarized Korektor LM |
