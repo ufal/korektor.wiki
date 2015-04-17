@@ -128,28 +128,12 @@ Olga | no_pruning               |    95.0    |   95.9   |    95.4    |
 " | prune_01                 |    95.0    |   95.9   |    95.4    |
 " | prune_02                |    95.0    |   95.9   |    95.4  |
 
-##### Diacritics error detection performance: unpruned Vs pruned LM models 
-
-Test dataset|LM pruning parameters| Precision  |Recall  |  F1-score  |
-------------------|-----------------------------------|---------------|---------|----------------|
-dejiny|no_pruning        |    99.5    |   97.9   |    98.7    |
-" |prune_001          |    99.5    |   97.9   |    98.7    |
-" |prune_01           |    99.5    |   97.9   |    98.7    |
-" |prune_02           |    99.5    |   97.8   |    98.6    |
-lisky|no_pruning         |    99.5    |   98.1   |    98.8    |
-" |prune_001           |    99.5    |   98.1   |    98.8    |
-" |prune_01            |    99.4    |   98.1   |    98.8    |
-" |prune_02            |    99.4    |   98.1   |    98.8    |
-povesti|no_pruning       |    98.8    |   94.5   |    96.6    |
-" |prune_001         |    98.7    |   94.5   |    96.6    |
-" |prune_01          |    98.7    |   94.4   |    96.5    |
-" |prune_02          |    98.7    |   94.4   |    96.5    |
 
 
 
 ##### Spell checker error correction performance: unpruned Vs pruned LM models 
 
--\-   | -\-                   |  top-1   |  top-1   |  top-1   |  top-2   |  top-2   |  top-2   |  top-3   |  top-3   |  top-3   |
+-/-   | -/-                   |  top-1   |  top-1   |  top-1   |  top-2   |  top-2   |  top-2   |  top-3   |  top-3   |  top-3   |
 ----  | -----------------    |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |  -----   |
 Test dataset | LM pruning parameters              |precision |  recall  | F1-score |precision |  recall  | F1-score |precision |  recall  | F1-score |
 Olga | no_pruning          |   86.8   |   95.5   |   91.0   |   91.8   |   95.7   |   93.7   |   93.2   |   95.8   |   94.5   |
