@@ -20,10 +20,6 @@ Single edit errors are used to train the Korektor model.
 |Substitution errors|25072.0|84.15%|
 |a. Case errors|2006.0 |8.00% (of sub errors)|
 |b. Diacritic errors|15930.0  |   63.54% (of sub errors)|
-|Insertion errors |       1399.0  |    4.70%|
-|Deletion errors |       3247.0  |   10.90%|
-|Swap errors  |77.0  |    0.26%|
-
 
 
 
