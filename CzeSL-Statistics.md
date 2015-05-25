@@ -1,4 +1,4 @@
-# Error counts
+### Error counts
 
 |Item | Frequency | 
 |----- | ----------|
@@ -11,7 +11,16 @@ Single edit errors are spelling errors that are caused by a single edit operatio
 * Deletion
 * Swapping 
 
-# Distribution of single edit errors
+Single edit errors are used to train the Korektor model.  
+
+###  Distribution of single edit errors in CzeSL corpus
 
 | Error type | Frequency | %  |
+|Substitution errors             |      25072.0  |   84.15%|
+|      - Case errors             |       2006.0  |    8.00% (of sub errors)|
+|      - Diacritic errors        |      15930.0  |   63.54% (of sub errors)|
+|Insertion errors                |       1399.0  |    4.70%|
+|Deletion errors                 |       3247.0  |   10.90%|
+|Swap errors                     |         77.0  |    0.26%|
+
 
