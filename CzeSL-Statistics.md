@@ -15,7 +15,9 @@ Single edit errors are used to train the Korektor model.
 
 ###  Distribution of single edit errors in CzeSL corpus
 
+
 **Total errors = 29795**
+
 
 | Error type |Frequency| % (of total errors) |
 |------------|-----------|-----|
