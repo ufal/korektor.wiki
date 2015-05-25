@@ -39,9 +39,6 @@ Detailed information is available here:  http://ufal.mff.cuni.cz/korektor/model-
 | **d_ab** | deletion of letter **a** following after letter **b** |
 | **swap_ab** | swap of letters **ab** to **ba** |
 
-For more look here: http://ufal.mff.cuni.cz/korektor/model-creation#model_create_error_format
-
-
 
 
 ### Substitution errors
