@@ -15,7 +15,7 @@ Single edit errors are used to train the Korektor model.
 
 ###  Distribution of single edit errors in CzeSL corpus
 
-| Error type | Frequency | %  |
+| Error type |Frequency| %  |
 |------------|-----------|-----|
 |Substitution errors|25072.0|84.15%|
 |- Case errors  |2006.0 |8.00% (of sub errors)|
