@@ -15,6 +15,7 @@
 
 The above experiments use unpruned SYN2005 language model created from the Czech National Corpus.
 
+## Error Correction: Richter error model Vs CzeSL error model
 
 |\#                   |  top-1   |  top-1   |  top-1   |  top-2   |  top-2   |  top-2   |  top-3   |  top-3   |  top-3   |
 |---------------------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
