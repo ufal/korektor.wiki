@@ -28,14 +28,16 @@ Single edit errors are used to train the Korektor model.
 |Deletion errors|3247.0|10.90% |
 |Swap errors|77.0|0.26% |
 
-### How to read the following data
+### How to read the data in the following sections
+
+Detailed information is available here:  http://ufal.mff.cuni.cz/korektor/model-creation#model_create_error_format . For convenience, the table describing the error format from the above link is given below. 
 
 |Error | Description |
 |------|-------------|
-| s_ab | substitution of letter a for letter b |
-| i_abc |  insertion of letter a between letters b and c |
-| d_ab | deletion of letter a following after letter b |
-| swap_ab | swap of letters ab to ba |
+| **s_ab** | substitution of letter **a** for letter **b** |
+| **i_abc** |  insertion of letter **a** between letters **b** and **c** |
+| **d_ab** | deletion of letter **a** following after letter **b** |
+| **swap_ab** | swap of letters **ab** to **ba** |
 
 For more look here: http://ufal.mff.cuni.cz/korektor/model-creation#model_create_error_format
 
