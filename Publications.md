@@ -3,7 +3,7 @@
   of the 24th International Conference on Computational Linguistics (Coling
   2012)_, pp. 1-12, Coling 2012 Organizing Committee, Mumbai, India
 
-  ```{bibtex}
+  ```bibtex
   @inproceedings{richter-etal-2012,
   author    = {Michal Richter and Pavel Straňák and Alexandr Rosen},
   year      = 2012,
@@ -17,7 +17,7 @@
    ```
 - Michal Richter (2010): **[Advanced Czech Spellchecker](https://github.com/ufal/korektor/wiki/publications/richter-diploma-thesis.pdf)**. Master's Thesis, Charles University in Prague, Prague, Czech Republic, 65 pp., Sep 2010
 
-  ```{bibtex}
+  ```bibtex
   @mastersthesis{ richter2010,
   title   = {Advanced Czech Spellchecker},
   author  = {Michal Richter},
