@@ -14,9 +14,13 @@ czesl-czesl-b-w          |    87.4    |   66.6   |    75.6
 **Data set format : czesl-olga-a-w**
 
 czesl - error model
+
 olga  - test data set
+
 a     - level 1 data
+
 w     - level 2 data
+
 
                      ***************
                      Error correction
