@@ -1,3 +1,4 @@
+### Agenda 
 * Problems in error correction
     * Error distribution for native Vs non-native Czech
 * State-of-the-art in automatic error correction
