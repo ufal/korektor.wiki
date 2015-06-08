@@ -16,6 +16,6 @@
      
 ### Abstract
 
-Language model and error model are the two components that invariably influence the outcome of spell checking in noisy-channel based approach. Of these two components, the error model needs to be learned from examples of spelling errors and their correct equivalents. More often, the error model is trained from the error data obtained from native speakers. In this paper, we explore the applicability of native/non-native error models for both native/non-native texts. 
+Language model and error model are the two components that invariably influence the outcome of spell checking in noisy-channel based approach. Of these two components, the error model needs to be learned from examples of spelling errors and their correct equivalents. More often, the error model is trained from the error data obtained from native speakers. In this paper, we explore the applicability of native/non-native error models for both native/non-native texts....................
     
 
