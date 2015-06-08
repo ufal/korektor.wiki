@@ -1,7 +1,9 @@
+##Paper for the SloNLP workshop at ITAT 2015
+https://ufal.mff.cuni.cz/events/slonlp-2015
+
 ### !!! Abstract Deadline !!!
 http://www.timeanddate.com/time/zones/aoe 
 (at the latest, around noon on Tuesday from Prague)
-
 
 ### Agenda 
 * Problems in error correction
