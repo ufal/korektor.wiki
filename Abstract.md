@@ -24,6 +24,7 @@ Originally Korektor was trained on a small error corpus created by its author an
   2. We trained new error model specific for non-native Czech (learner corpus) and we show that it performs better than the standard error model not only for the learners' texts, but also for our standard evaluation data of native Czech.
 
 We will discuss the reason for this not-quite-intuitive improvement and based on this and on analysis of errors in both native and learners' Czech we will propose future directions of Korektor improvements and show how it can be applied to other languages.
+
 `(This is 193 words. Pavel)`
 
 ---
