@@ -22,15 +22,14 @@ http://www.timeanddate.com/time/zones/aoe
      
 ### Abstract
 
-In this paper we will present recent developments of Korektor: a statictical spellchecking system. Korektor uses language models in addition to a dictionary to find errors that are also in dictionary and it uses error probabilities (learned from error corpora) together with the language models to offer the most probable corrections.
+We present recent developments of Korektor, a statistical spellchecking system. In addition to a lexicon, Korektor uses language models to find real-word errors, detectable only in context. The models and error probabilities, learned from error corpora, are also used to suggest the most likely corrections.
+Korektor was originally trained on a small error corpus compiled by its author and used language models extracted from an in-house corpus WebColl. We show two recent improvements:
+  1. We built new language models from freely available (shuffled) versions of the Czech National Corpus and show that these perform consistently better on texts produced by native speakers and non-native learners of Czech.
+  2. We trained a new error model on a manually annotated learner corpus and show that it performs better than the standard error model not only for the learners' texts, but also for our standard evaluation data of native Czech.
 
-Originally Korektor was trained on a small error corpus created by its author and used language models extracted from an in-house corpus WebColl. We will show 2 recent improvements:
-  1. We created new language models from freely available (shuffled) versions of Czech National Corpus and we will show that these perform consistently better on both native and non-native Czech errors.
-  2. We trained new error model specific for non-native Czech (learner corpus) and we show that it performs better than the standard error model not only for the learners' texts, but also for our standard evaluation data of native Czech.
+We discuss the reason for this not-quite-intuitive improvement. Based on these findings and on an analysis of errors in both native and learners' Czech we propose directions for further improvements of Korektor and show how it can be applied to other languages.
 
-We will discuss the reason for this not-quite-intuitive improvement and based on this and on analysis of errors in both native and learners' Czech we will propose future directions of Korektor improvements and show how it can be applied to other languages.
-
-`(This is 193 words. Pavel)`
+`(This is 189 words. Saša)`
 
 ---
 
