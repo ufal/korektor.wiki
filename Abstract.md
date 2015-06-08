@@ -1,3 +1,8 @@
+### !!! Abstract Deadline !!!
+http://www.timeanddate.com/time/zones/aoe 
+(at the latest, around noon on Tuesday from Prague)
+
+
 ### Agenda 
 * Problems in error correction
     * Error distribution for native Vs non-native Czech
