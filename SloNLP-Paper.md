@@ -22,10 +22,12 @@ http://www.timeanddate.com/time/zones/aoe
     * explanation: small and not very variable error data for native Czech
 
 ### Title
-1. * **Language/error model improvements to Korektor: A statistical spell checking system**
-1. * **Language/error model improvements to Korektor: A case study with native/non-native texts**
+
 1. * **Language/error model improvements to Korektor spell checking system: A case study with native/non-native Czech texts**
 1. * **Language/error model improvements to Korektor spell checking system: A case study with native/non-native texts**
+1. * **Language/error model improvements to Korektor: A statistical spell checking system**
+1. * **Language/error model improvements to Korektor: A case study with native/non-native texts**
+
 
      
 ### Abstract
