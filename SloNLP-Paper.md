@@ -22,12 +22,13 @@ http://www.timeanddate.com/time/zones/aoe
     * explanation: small and not very variable error data for native Czech
 
 ### Title
-* **Language/error model improvements to Korektor: A statistical spell checking system.**
+* **Language/error model improvements to Korektor: A statistical spell checking system**
+* **Language/error model improvements to Korektor: A case study with native/non-native texts**
 
      
 ### Abstract
 
-We present recent developments of Korektor, a statistical spellchecking system. In addition to a lexicon, Korektor uses language models to find real-word errors, detectable only in context. The models and error probabilities, learned from error corpora, are also used to suggest the most likely corrections.
+We present recent developments of Korektor, a statistical spell checking system. In addition to a lexicon, Korektor uses language models to find real-word errors, detectable only in context. The models and error probabilities, learned from error corpora, are also used to suggest the most likely corrections.
 Korektor was originally trained on a small error corpus compiled by its author and used language models extracted from an in-house corpus WebColl. We show two recent improvements:
   1. We built new language models from freely available (shuffled) versions of the Czech National Corpus and show that these perform consistently better on texts produced by native speakers and non-native learners of Czech.
   2. We trained a new error model on a manually annotated learner corpus and show that it performs better than the standard error model not only for the learners' texts, but also for our standard evaluation data of native Czech.
