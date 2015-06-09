@@ -24,6 +24,7 @@ http://www.timeanddate.com/time/zones/aoe
 ### Title
 
 ~~1. Language/error model improvements to Korektor: A case study with native/non-native Czech texts~~
+
 1. Improvements to Korektor: A case study with native and non-native Czech
 
 
