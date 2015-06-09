@@ -21,6 +21,9 @@ http://www.timeanddate.com/time/zones/aoe
     * Czesl error model 
     * explanation: small and not very variable error data for native Czech
 
+### Title
+* Language/error model improvements to Korektor: A statistical spell checking system. 
+
      
 ### Abstract
 
