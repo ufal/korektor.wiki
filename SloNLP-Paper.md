@@ -26,6 +26,7 @@ http://www.timeanddate.com/time/zones/aoe
 1. Language/error model improvements to Korektor statistical spell checking system: A case study with native/non-native Czech texts
 1. Language/error model improvements to Korektor: A case study with native/non-native Czech texts
 1. Language/error model improvements to Korektor: A statistical spell checking system
+1. Improvements to Korektor: A case study with native and non-native Czech
 
 
 
