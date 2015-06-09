@@ -1,9 +1,9 @@
 ##Paper for the SloNLP workshop at ITAT 2015
 https://ufal.mff.cuni.cz/events/slonlp-2015
 
-### !!! Abstract Deadline !!!
+### !!! Full paper deadline !!!
+**15.6.2015 -** (at the latest, around noon, on 16.6.2015, from Prague)
 http://www.timeanddate.com/time/zones/aoe 
-(at the latest, around noon on Tuesday from Prague)
 
 ### Agenda 
 * Problems in error correction
@@ -24,13 +24,6 @@ http://www.timeanddate.com/time/zones/aoe
 ### Title
 
 **Improvements to Korektor: A case study with native and non-native Czech**
-
-~~1. Language/error model improvements to Korektor: A case study with native/non-native Czech texts~~
-
-
-
-
-
      
 ### Abstract
 
