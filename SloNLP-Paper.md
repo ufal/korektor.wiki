@@ -24,6 +24,7 @@ http://www.timeanddate.com/time/zones/aoe
 ### Title
 * **Language/error model improvements to Korektor: A statistical spell checking system**
 * **Language/error model improvements to Korektor: A case study with native/non-native texts**
+* **Language/error model improvements to Korektor spell checking system: A case study with native/non-native Czech texts**
 * **Language/error model improvements to Korektor spell checking system: A case study with native/non-native texts**
 
      
