@@ -6,20 +6,33 @@ https://ufal.mff.cuni.cz/events/slonlp-2015
 http://www.timeanddate.com/time/zones/aoe 
 
 ### Agenda 
-* Problems in error correction
-    * Error distribution for native Vs non-native Czech
+* Introduction
+    * Problems in error correction
+* Error distribution for native Vs non-native Czech
+    * from Richter thesis (existing table)
+    * CzesL error distributions (wa level and wb level)
 * State-of-the-art in automatic error correction
     * Korektor 
     * Previous work on correction systems for non-native texts
 * Current improvments for native Czech spelling correction
     * Improvements at the LM level 
 * Work in progress for improving spelling correction of non-native Czech
-    * desc CzeSL
+    * desc CzeSL and details on errors 
     * experiments at error models : Richter Vs CzeSL
         * at a-level and b-level
-* State-of-the-art for native Czech 
-    * Czesl error model 
-    * explanation: small and not very variable error data for native Czech
+        * the results are shown for the errors the Korektor spell checker can correct !!!
+* Discussion
+    * What can be corrected
+    * What actually we corrected
+    * Limitations of what can be corrected Vs Errors in the native and non-native data
+    * limitation due to heterogeneous character of CzeSL
+* Conclusions
+    * State-of-the-art for native Czech is when using the Czesl error model 
+       * explanation: small and not very variable error data for native Czech
+       * Combined error model has to be tried
+       * Future work: Improvements to error correction types based on the data.
+            * Also needed for new languages
+    * More CzeSL SGT data possible to get corrected in future
 
 ### Title
 
